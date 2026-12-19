@@ -1,16 +1,16 @@
 {
   "model_weights": {
-    "Hybrid_Ridge_CatBoost": 0.49973234404154027,
-    "MLForecast_LGBM": 0.27451332818638563,
-    "Ridge_AR_Exo": 0.19729175660865222,
-    "LogMSTL_ETS": 0.028462571163421872
+    "Hybrid_Ridge_CatBoost": 0.4964513661523116,
+    "MLForecast_LGBM": 0.264357744497724,
+    "Ridge_AR_Exo": 0.18618209718349782,
+    "LogMSTL_ETS": 0.05300879216646668
   },
   "cv_info": {
     "n_folds": 12,
     "n_oof_days": 192,
     "horizon_days": 16,
-    "empirical_cov80_pct": 79.7,
-    "empirical_cov95_pct": 94.8,
-    "runtime_sec": 22.06
+    "empirical_cov80_pct": 78.6,
+    "empirical_cov95_pct": 94.3,
+    "runtime_sec": 23.77
   }
 }
